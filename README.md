@@ -9,14 +9,14 @@ I build payment, wallet and identity-verification systems for Libyan government 
 - Member, Digital Transformation Committee (May 2023 to July 2024), Ministry of Civil Service
 
 ## Case studies
-- [SWAPay e-gift card platform](https://bengharbia.ly/projects/swapay/), SWAPay, 2025-2026
-- [Foreign Companies Branch Registration](https://bengharbia.ly/projects/foreign-companies/), EIDC, 2026
-- [Madmun digital gift cards](https://bengharbia.ly/projects/madmun/), Developer Company, 2026
-- [EIDC compulsory insurance app](https://bengharbia.ly/projects/insurance-mobile/), EIDC, 2026
-- [EIDC compulsory insurance system](https://bengharbia.ly/projects/insurance-system/), EIDC, 2025-2026
-- [Hadatha Albena](https://bengharbia.ly/projects/hadatha-albena/), 2026
-- [Delivery Man food delivery platform](https://bengharbia.ly/projects/delivery-man/), Delivery Man, 2025-2026
-- [Tadawul-Tech orchestration gateway](https://bengharbia.ly/projects/orchestration-gateway/), Tadawul-Tech, 2026
+- [SWAPay e-gift card platform](https://bengharbia.ly/projects/swapay/?ref=github), SWAPay, 2025-2026
+- [Foreign Companies Branch Registration](https://bengharbia.ly/projects/foreign-companies/?ref=github), EIDC, 2026
+- [Madmun digital gift cards](https://bengharbia.ly/projects/madmun/?ref=github), Developer Company, 2026
+- [EIDC compulsory insurance app](https://bengharbia.ly/projects/insurance-mobile/?ref=github), EIDC, 2026
+- [EIDC compulsory insurance system](https://bengharbia.ly/projects/insurance-system/?ref=github), EIDC, 2025-2026
+- [Hadatha Albena](https://bengharbia.ly/projects/hadatha-albena/?ref=github), 2026
+- [Delivery Man food delivery platform](https://bengharbia.ly/projects/delivery-man/?ref=github), Delivery Man, 2025-2026
+- [Tadawul-Tech orchestration gateway](https://bengharbia.ly/projects/orchestration-gateway/?ref=github), Tadawul-Tech, 2026
 
 ## Contact
-[bengharbia.ly](https://bengharbia.ly) | [LinkedIn](https://linkedin.com/in/abdurraouf-ben-gharbia-5b09a8161/) | [Email](mailto:Rauf@bengharbia.ly) | [CV (PDF)](https://bengharbia.ly/resume.pdf)
+[bengharbia.ly](https://bengharbia.ly/?ref=github) | [LinkedIn](https://www.linkedin.com/in/bengharbia/) | [Email](mailto:Rauf@bengharbia.ly) | [CV (PDF)](https://bengharbia.ly/resume.pdf)
